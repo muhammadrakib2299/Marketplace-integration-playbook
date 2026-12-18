@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping make this playbook accurate and useful. Small, well-sourced updates are welcome. Each marketplace should have a focused guide, clear access status, and dates that help readers judge freshness.
+Thanks for helping make API Trail accurate and useful. Small, well-sourced updates are welcome. Each marketplace should have a focused guide, clear access status, and dates that help readers judge freshness.
 
 ## Before you contribute
 

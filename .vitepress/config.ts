@@ -6,7 +6,7 @@ import { pageContext } from '../scripts/page-context.mjs'
 import { footerMarketplaces, themeRoutes } from '../scripts/site-links.mjs'
 import { buildSidebar } from '../scripts/sidebar.mjs'
 
-const repositoryUrl = 'https://github.com/muhammadrakib2299/marketplace-integration-playbook'
+const repositoryUrl = 'https://github.com/muhammadrakib2299/apitrail'
 
 // Engineering docs, shared by the top nav and the /docs/ sidebar.
 const docs = [
@@ -36,9 +36,9 @@ export default defineConfigWithTheme<
   lang: 'en-US',
   // VitePress persists the user's selection in localStorage (`vitepress-theme-appearance`).
   appearance: true,
-  title: 'Marketplace Integration Playbook',
+  title: 'API Trail',
   description:
-    'A source-linked developer handbook for seller authorization, marketplace APIs, data migration, and reliable operations.',
+    'Source-linked guides to building on platform APIs, starting with online marketplaces: seller authorization, data migration, and reliable operations.',
   srcExclude: [
     'README.md',
     'CONTRIBUTING.md',
@@ -80,8 +80,8 @@ export default defineConfigWithTheme<
     },
   },
   themeConfig: {
-    // One-word brand in the top bar; the full name stays in page titles and metadata.
-    siteTitle: 'Playbook',
+    // The brand in the top bar; page titles end with it too ("Orders API | API Trail").
+    siteTitle: 'API Trail',
     logo: '/brand-mark.svg',
     buildDate: new Date().toISOString().slice(0, 10),
     // A bounded footer: a few recently verified marketplaces, never the whole catalog.
@@ -109,7 +109,7 @@ export default defineConfigWithTheme<
         translations: {
           button: {
             buttonText: 'Search marketplaces, APIs, workflows…',
-            buttonAriaLabel: 'Search the playbook',
+            buttonAriaLabel: 'Search API Trail',
           },
         },
       },

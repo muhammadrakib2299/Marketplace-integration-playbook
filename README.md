@@ -1,10 +1,10 @@
-# Marketplace Integration Playbook
+# API Trail
 
-[![Documentation quality](https://github.com/muhammadrakib2299/marketplace-integration-playbook/actions/workflows/docs-quality.yml/badge.svg)](https://github.com/muhammadrakib2299/marketplace-integration-playbook/actions/workflows/docs-quality.yml)
+[![Documentation quality](https://github.com/muhammadrakib2299/apitrail/actions/workflows/docs-quality.yml/badge.svg)](https://github.com/muhammadrakib2299/apitrail/actions/workflows/docs-quality.yml)
 
 ![Abstract illustration of marketplace channels connecting through an integration hub to warehouse and data systems](public/marketplace-integration-cover.png)
 
-A community-maintained, source-linked handbook for designing marketplace integrations. It covers Amazon SP-API in depth and TikTok Shop Partner API at the API-family level. Browse the [developer-first documentation site](https://marketplace-integration-playbook.vercel.app/) or explore the source here.
+API Trail is a community-maintained, source-linked handbook for building integrations on platform APIs, starting with online marketplaces. It covers Amazon SP-API in depth and TikTok Shop Partner API at the API-family level. Browse the [developer-first documentation site](https://marketplace-integration-playbook.vercel.app/) or explore the source here. API Trail is a project by [SQRIVO Technologies](https://sqrivo.com).
 
 ## Start with the Amazon developer journey
 

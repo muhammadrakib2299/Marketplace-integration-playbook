@@ -109,7 +109,7 @@ const verified = computed(() => {
         <span class="mip-hub-card-icon"><FlaskConical :size="18" :stroke-width="1.75" aria-hidden="true" /></span>
         <h3>How do I test safely?</h3>
         <p>
-          {{ hub.testsRecorded ? 'This playbook records tests in the guides.' : 'This playbook records no sandbox or production tests for this marketplace.' }}
+          {{ hub.testsRecorded ? 'API Trail records tests in the guides.' : 'API Trail records no sandbox or production tests for this marketplace.' }}
           For the provider's own test options, see:
         </p>
         <ul v-if="hub.operationsGuides.length" class="mip-hub-links">
@@ -121,7 +121,7 @@ const verified = computed(() => {
       </article>
     </div>
 
-    <h2 id="coverage-in-this-playbook" class="mip-hub-h2">Coverage in this playbook</h2>
+    <h2 id="coverage-in-api-trail" class="mip-hub-h2">Coverage in API Trail</h2>
     <p class="mip-hub-note">
       {{ hub.counts.documentedTopics }} of {{ hub.counts.topics }} integration topics have a guide. A guide means the
       official documentation was reviewed for that topic, not that the integration was tested.

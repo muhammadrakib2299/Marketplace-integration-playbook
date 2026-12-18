@@ -1,7 +1,8 @@
 ---
 layout: page
-title: Marketplace Integration Playbook
-description: Source-linked API references, workflows, and sample payloads for building marketplace integrations.
+title: API Trail
+titleTemplate: Source-linked API integration guides
+description: Source-linked API references, workflows, and sample payloads for building integrations, starting with online marketplaces.
 ---
 
 <!-- markdownlint-disable MD033 -->

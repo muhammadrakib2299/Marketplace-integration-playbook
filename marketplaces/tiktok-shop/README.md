@@ -2,7 +2,7 @@
 
 **Status:** expanded from a single operation into a source-linked API directory covering the major TTS API domains. **Evidence:** official documentation review only; no app authorization, API, sandbox, or production calls were performed. **Coverage:** broad API-family mapping plus focused guides for authorization, products, orders, fulfillment, logistics, returns/refunds, finance, events, and development. Operation-level schemas remain on the live Partner Center references.
 
-TikTok Shop Partner Center and TikTok for Developers are separate documentation and access contexts. This playbook covers the **TikTok Shop TTS API**, not Login Kit, Content Posting, Research API, or other TikTok for Developers products.
+TikTok Shop Partner Center and TikTok for Developers are separate documentation and access contexts. API Trail covers the **TikTok Shop TTS API**, not Login Kit, Content Posting, Research API, or other TikTok for Developers products.
 
 ## Start here
 

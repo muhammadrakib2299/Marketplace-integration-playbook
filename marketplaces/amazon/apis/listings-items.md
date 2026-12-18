@@ -55,7 +55,7 @@ marketplace_id = "MARKETPLACE_ID"
 headers = {
     "x-amz-access-token": os.environ["SP_API_ACCESS_TOKEN"],
     "x-amz-date": datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"),
-    "user-agent": "MarketplaceIntegrationPlaybook/1.0 (Language=Python)",
+    "user-agent": "APITrail/1.0 (Language=Python)",
 }
 url = f"{base}/listings/2021-08-01/items/{quote(seller_id, safe='')}/{quote(sku, safe='')}"
 
@@ -99,7 +99,7 @@ quantity = 12
 headers = {
     "x-amz-access-token": os.environ["SP_API_ACCESS_TOKEN"],
     "x-amz-date": datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"),
-    "user-agent": "MarketplaceIntegrationPlaybook/1.0 (Language=Python)",
+    "user-agent": "APITrail/1.0 (Language=Python)",
     "content-type": "application/json",
 }
 url = f"{base}/listings/2021-08-01/items/{quote(seller_id, safe='')}/{quote(sku, safe='')}"

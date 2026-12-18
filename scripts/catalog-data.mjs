@@ -268,7 +268,7 @@ export function readFrontmatter(root, route) {
   return match ? (parse(match[1]) ?? {}) : {}
 }
 
-// Per marketplace, which guide topics this playbook documents. A capability is "documented"
+// Per marketplace, which guide topics API Trail documents. A capability is "documented"
 // only when a guide on that topic exists; nothing is inferred from the API alone.
 export function buildCapabilities(marketplaces, guides, topics) {
   return Object.fromEntries(

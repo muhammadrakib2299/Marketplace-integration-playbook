@@ -64,7 +64,7 @@ const guideCatalog = (guides) => ({
 })
 
 function withTempRoot(files, run) {
-  const root = mkdtempSync(join(tmpdir(), 'playbook-catalog-'))
+  const root = mkdtempSync(join(tmpdir(), 'apitrail-catalog-'))
   try {
     for (const [path, content] of Object.entries(files)) {
       mkdirSync(dirname(join(root, path)), { recursive: true })
