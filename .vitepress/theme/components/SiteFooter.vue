@@ -3,7 +3,7 @@ import { computed } from 'vue'
 import { useData, withBase } from 'vitepress'
 import { formatDisplayDate } from '../../../scripts/format-date.mjs'
 
-const repositoryUrl = 'https://github.com/muhammadrakib2299/marketplace-integration-playbook'
+const repositoryUrl = 'https://github.com/muhammadrakib2299/apitrail'
 const { theme } = useData()
 
 // "Built 10 Nov 2026" in UTC, so the server render and the browser agree.
@@ -39,9 +39,12 @@ const href = (link: FooterLink) => (link.external ? link.link : withBase(link.li
         <div class="mip-footer-brand">
           <a class="mip-footer-logo" :href="withBase('/')">
             <img :src="withBase('/brand-mark.svg')" alt="" width="26" height="26" />
-            Playbook
+            API Trail
           </a>
-          <p>Source-linked guides for building marketplace integrations, from seller consent to reliable sync.</p>
+          <p>Source-linked guides for building on platform APIs, starting with marketplaces: from seller consent to reliable sync.</p>
+          <p class="mip-footer-credit">
+            A project by <a href="https://sqrivo.com" target="_blank" rel="noreferrer">SQRIVO Technologies</a>
+          </p>
         </div>
         <nav v-for="column in columns" :key="column.title" class="mip-footer-col" :aria-label="column.title">
           <div class="mip-footer-heading">{{ column.title }}</div>

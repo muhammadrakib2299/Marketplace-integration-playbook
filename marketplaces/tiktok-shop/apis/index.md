@@ -6,7 +6,7 @@ TikTok Shop calls this platform the **TTS API**. It exposes authorized shop data
 
 ## API family directory
 
-| API family | What it covers | Coverage in this playbook |
+| API family | What it covers | Coverage in API Trail |
 |---|---|---|
 | [Product API](products.md) | Categories, attributes, media, product creation/editing, product details, price and inventory surfaces. | Domain guide; operation-level links and lifecycle notes. |
 | [Order API](orders.md) | Order list/detail retrieval, order identifiers, status transitions, and order webhooks. | Domain guide; synchronization workflow and status model. |

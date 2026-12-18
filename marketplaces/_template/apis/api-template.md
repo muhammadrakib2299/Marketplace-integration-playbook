@@ -44,7 +44,7 @@ List relevant operations, not every operation in the provider's catalog. Link th
 
 ## How this API connects to other API groups
 
-Describe upstream data sources, downstream consumers, identifiers shared across API groups, and ownership of state. Mark provider-mandated sequencing separately from this playbook's recommended architecture.
+Describe upstream data sources, downstream consumers, identifiers shared across API groups, and ownership of state. Mark provider-mandated sequencing separately from API Trail's recommended architecture.
 
 ```mermaid How this API connects to other API groups
 sequenceDiagram

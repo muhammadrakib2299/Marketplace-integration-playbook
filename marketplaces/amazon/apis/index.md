@@ -2,7 +2,7 @@
 
 > **Directory snapshot: 2026-11-06.** Amazon's official [SP-API Models directory](https://developer-docs.amazon.com/sp-api/docs/sp-api-models) lists **57 API/model-family entries** in this snapshot. This is a directory-entry count, not 57 APIs needed by every seller, not a count of operations, and not a count of endpoints. The directory includes seller-only, vendor-only, shared, special-purpose, and region-scoped entries. Versions and entries change; re-count from the official directory before implementation.
 
-This playbook currently goes deep on the **seller listing migration and synchronization path** and begins operation-level coverage for Catalog Items, Listings Items, Orders, and Reports. The [seller-versus-vendor comparison](seller-vendor-comparison.md) classifies all 57 directory entries at the family/use-case level. It does not replace operation-level permission checks or complete the remaining API dossiers. Use the live reference and role mapping before enabling any operation.
+API Trail currently goes deep on the **seller listing migration and synchronization path** and begins operation-level coverage for Catalog Items, Listings Items, Orders, and Reports. The [seller-versus-vendor comparison](seller-vendor-comparison.md) classifies all 57 directory entries at the family/use-case level. It does not replace operation-level permission checks or complete the remaining API dossiers. Use the live reference and role mapping before enabling any operation.
 
 ## How Amazon's official documentation is organized
 
@@ -39,7 +39,7 @@ The model files are the structured source for operation and payload shapes, but 
 
 ## Which APIs belong in a seller listing migration?
 
-| Surface / version | Purpose | How it connects | Coverage in this playbook |
+| Surface / version | Purpose | How it connects | Coverage in API Trail |
 |---|---|---|---|
 | [Sellers API v1](https://developer-docs.amazon.com/sp-api/reference/sellers-v1) | Seller/account marketplace participation data. | Helps discover supported marketplaces after authorization; does not import listings. | Directory only; operation-level review pending. |
 | [Listings Items API v2021-08-01](https://developer-docs.amazon.com/sp-api/reference/listings-items-v2021-08-01) | Read, search, create, update, or delete seller SKU listings. | Primary live listing surface; use for bounded reads, per-SKU writes, status and issue checks. | Core migration workflow documented below. |
@@ -91,7 +91,7 @@ This is an engineering sequence, not a provider-mandated sequence for every acco
 
 ## What “API count” means here
 
-The **57** figure counts headings in Amazon's SP-API Models directory snapshot on 2026-11-05. That directory combines distinct versions and account eligibility groups (seller/vendor) and includes special or regional entries. It does not count operations. This playbook's scoped inventory above is a subset and is not a substitute for Amazon's current use-case directories. To count an implementation scope, record the selected API family, model version, operation names, seller/vendor eligibility, and review date. See [seller use cases](https://developer-docs.amazon.com/sp-api/docs/sp-api-seller-use-cases), [vendor use cases](https://developer-docs.amazon.com/sp-api/docs/sp-api-vendor-use-cases), and the [official models repository](https://github.com/amzn/selling-partner-api-models).
+The **57** figure counts headings in Amazon's SP-API Models directory snapshot on 2026-11-05. That directory combines distinct versions and account eligibility groups (seller/vendor) and includes special or regional entries. It does not count operations. API Trail's scoped inventory above is a subset and is not a substitute for Amazon's current use-case directories. To count an implementation scope, record the selected API family, model version, operation names, seller/vendor eligibility, and review date. See [seller use cases](https://developer-docs.amazon.com/sp-api/docs/sp-api-seller-use-cases), [vendor use cases](https://developer-docs.amazon.com/sp-api/docs/sp-api-vendor-use-cases), and the [official models repository](https://github.com/amzn/selling-partner-api-models).
 
 ## Evidence status
 
