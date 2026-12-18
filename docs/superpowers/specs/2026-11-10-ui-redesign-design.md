@@ -273,3 +273,12 @@ The owner found the Harbor palette "looks so poor" and asked for a site that is 
 - **Diagrams:** labels are SVG text (mermaid's top-level `htmlLabels: false`). HTML labels inherited the article's `p` line height after mermaid had sized each box, which clipped the last line of a wrapped label. Diagrams wait for the web fonts before measuring.
 - **Coverage matrix:** its cells use 9 px side padding instead of the tables' 12 px, so its eight columns still fit the narrower column at 1366, 1440, and 1920 px instead of scrolling.
 - **Not changed:** components, content, and navigation.
+
+## 11. Revision 2026-12-18: API Trail name
+
+The owner renamed the project API Trail, a name that also fits the platform APIs and MCP servers planned beyond marketplaces. This revision supersedes section 7's one-word "Playbook" brand.
+
+- **Name:** the top bar reads "API Trail", page titles end with "| API Trail", and the home page title is "API Trail | Source-linked API integration guides". The GitHub repository is `apitrail`; GitHub redirects the old URL.
+- **Scope in copy:** descriptions say "starting with online marketplaces". MCP servers and other platforms join the copy when their pages exist, so no text claims coverage the repository cannot evidence.
+- **Credit:** the footer credits SQRIVO Technologies, the owner's company, with a link to sqrivo.com.
+- **Not changed:** the `mip-` class, token, and frontmatter prefix; the brand mark; the palette; and the live address, marketplace-integration-playbook.vercel.app, until the Vercel project gets its new domain.
