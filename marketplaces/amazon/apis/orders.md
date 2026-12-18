@@ -107,7 +107,7 @@ def get_json(client: httpx.Client, url: str, *, access_token: str, params=None):
         headers = {
             "x-amz-access-token": access_token,
             "x-amz-date": datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"),
-            "user-agent": "MarketplaceIntegrationPlaybook/1.0 (Language=Python)",
+            "user-agent": "APITrail/1.0 (Language=Python)",
             "accept": "application/json",
         }
         try:

@@ -802,6 +802,13 @@ html:not(.dark) .mip-logo[data-tone='bright'] .mip-logo-glyph {
   line-height: 1.6;
 }
 
+/* The company credit: brighter than the muted footer text and always underlined, so it reads as a link. */
+.mip-footer-credit a {
+  color: var(--mip-chrome-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .mip-footer-heading {
   margin-bottom: 10px;
   color: var(--mip-chrome-text);
